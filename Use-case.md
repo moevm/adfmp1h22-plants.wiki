@@ -31,3 +31,6 @@
 
 ## Макет приложения
 ![](https://user-images.githubusercontent.com/42904441/159179338-3b892034-2f19-4ccc-8f45-ed012d7c2ffc.png)
+
+## Скринкаст
+![](https://user-images.githubusercontent.com/42904441/159179835-c0aa0da9-f372-4195-973a-8379d7a62e58.gif)
